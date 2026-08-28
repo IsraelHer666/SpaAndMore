@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sucursales - Spa and More</title>
+  <link rel="icon" type="image/svg+xml" href="./assets/img/favicon.svg">
+  <link rel="stylesheet" type="text/css" href="./css/bootstrap.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" type="text/css" href="./css/estilos.css">
+  <link rel="stylesheet" type="text/css" href="./css/jAlert.css">
+  <script src="./js/jquery.js"></script>
+  <script src="./js/bootstrap.js"></script>
+  <script src="./js/jquerypano.js"></script>
+  <script src="./js/360degree.js"></script>
+  <script src="./js/jAlert.js"></script>
+  <script src="./js/funciones_formulario.js"></script>
+</head>
+
+<body>
+  <!-- Navigation -->
+  <nav class="navbar navbar-expand-lg sticky-top navbar-light bg-light shadow-sm">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="./index.html">
+        <i class="fa-solid fa-spa text-success me-2"></i>Spa and More
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent"
+        aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarSupportedContent">
+        <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+          <li class="nav-item">
+            <a class="nav-link" href="./index.html"><i class="fa-solid fa-house me-1"></i>Inicio</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link active fw-bold" aria-current="page" href="./sucursales.html"><i class="fa-solid fa-location-dot me-1"></i>Sucursales</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="./formulario.html"><i class="fa-solid fa-envelope me-1"></i>Contáctanos</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="./historia.html"><i class="fa-solid fa-book-open me-1"></i>Nuestra Historia</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="./redes-sociales.html"><i class="fa-solid fa-share-nodes me-1"></i>Redes Sociales</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Pano 360 Section (Limpio sin rectángulos oscuros sobrepuestos) -->
+  <div id="myPano" class="pano">
+    <div class="controls">
+      <a href="#" class="left">&laquo;</a>
+      <a href="#" class="right">&raquo;</a>
+    </div>
+    <div class="container h-100">
+      <div class="row h-100 align-items-center">
+        <div class="col-12 text-center text-light">
+          <h1 class="fw-light text-light text-shadow">Sucursal Reforma</h1>
+          <p class="lead text-light">Av. Paseo de la Reforma 150, Cuauhtémoc, CDMX</p>
+          <p class="lead">Horarios: 7:00 am a 10:00 pm</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Ubicación y Mapa -->
+  <section class="ubi py-5" id="ubicacion">
+    <div class="container">
+      <div class="text-center mb-4">
+        <h2 class="fw-bold">Ubicación de Nuestras Instalaciones</h2>
+        <p class="text-muted">No te vas a arrepentir. Una vez que entras, no querrás salir.</p>
+      </div>
+
+      <div class="row align-items-center g-4">
+        <div class="col-lg-4">
+          <div class="card p-4 shadow-sm border-0 h-100">
+            <h4 class="fw-bold text-success mb-3"><i class="fa-solid fa-map-pin me-2"></i>Visítanos en</h4>
+            <p class="text-muted mb-2">Durango 81-402, Roma Norte, Cuauhtémoc, 06700 Ciudad de México, CDMX</p>
+            <hr>
+            <p class="mb-1"><strong>Teléfono:</strong> 55 1234 5678</p>
+            <p class="mb-0"><strong>Correo:</strong> contacto@elspa.com.mx</p>
+          </div>
+        </div>
+        <div class="col-lg-8">
+          <div class="mapa shadow-sm rounded-4 overflow-hidden">
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d15051.149376251224!2d-99.17814373970036!3d19.42159210317424!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x85d1ff27dce13ca1%3A0x2b9df5d013a344e0!2sLakshmi%20Spa%20CDMX!5e0!3m2!1ses-419!2smx!4v1787886790822!5m2!1ses-419!2smx" width="100%" height="400" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Botón Ir Arriba (Back to top) -->
+  <button type="button" id="btnBackToTop" class="btn btn-success rounded-circle position-fixed bottom-0 end-0 m-4 shadow" style="display: none; width: 48px; height: 48px; z-index: 1050;">
+    <i class="fa-solid fa-arrow-up"></i>
+  </button>
+
+  <!-- Footer -->
+  <footer id="redesSociales" class="bg-dark text-white py-4 mt-auto">
+    <div class="container text-center">
+      <div class="mb-3">
+        <a href="https://www.youtube.com/" target="_blank" rel="noopener noreferrer" class="text-white me-3 fs-4 hover-opacity">
+          <i class="fa-brands fa-youtube"></i>
+        </a>
+        <a href="https://web.facebook.com" target="_blank" rel="noopener noreferrer" class="text-white me-3 fs-4 hover-opacity">
+          <i class="fa-brands fa-facebook"></i>
+        </a>
+        <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" class="text-white me-3 fs-4 hover-opacity">
+          <i class="fa-brands fa-instagram"></i>
+        </a>
+        <a href="https://x.com/?lang=es" target="_blank" rel="noopener noreferrer" class="text-white fs-4 hover-opacity">
+          <i class="fa-brands fa-x-twitter"></i>
+        </a>
+      </div>
+      <p class="mb-1 text-secondary">SpaAndMore - Todos los derechos reservados</p>
+      <p class="mb-0 text-secondary">© 2026 SpaAndMore</p>
+    </div>
+  </footer>
+
+</body>
+
+</html>

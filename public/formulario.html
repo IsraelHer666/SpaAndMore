@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Reserva tu visita - Spa and More</title>
+  <link rel="icon" type="image/svg+xml" href="./assets/img/favicon.svg">
+  <link rel="stylesheet" type="text/css" href="./css/bootstrap.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" type="text/css" href="./css/estilos.css">
+  <link rel="stylesheet" type="text/css" href="./css/jAlert.css">
+  <script src="./js/jquery.js"></script>
+  <script src="./js/bootstrap.js"></script>
+  <script src="./js/jAlert.js"></script>
+  <script src="./js/funciones_formulario.js"></script>
+</head>
+
+<body>
+  <!-- Navigation Bar -->
+  <nav class="navbar navbar-expand-lg sticky-top navbar-light bg-light shadow-sm">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="./index.html">
+        <i class="fa-solid fa-spa text-success me-2"></i>Spa and More
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent"
+        aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarSupportedContent">
+        <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+          <li class="nav-item">
+            <a class="nav-link" href="./index.html"><i class="fa-solid fa-house me-1"></i>Inicio</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="./sucursales.html"><i class="fa-solid fa-location-dot me-1"></i>Sucursales</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link active fw-bold" aria-current="page" href="./formulario.html"><i class="fa-solid fa-envelope me-1"></i>Contáctanos</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="./historia.html"><i class="fa-solid fa-book-open me-1"></i>Nuestra Historia</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="./redes-sociales.html"><i class="fa-solid fa-share-nodes me-1"></i>Redes Sociales</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Encabezado -->
+  <header class="bg-gradient-header py-4 text-center text-white">
+    <div class="container">
+      <h1 class="h2 fw-bold mb-1">Contacto y Reservaciones</h1>
+      <p class="mb-0 text-white-50">Reserva tu tratamiento y agenda tu día de relajación en El Spa</p>
+    </div>
+  </header>
+
+  <!-- Formulario de Contacto -->
+  <section class="py-5">
+    <div class="container">
+      <div class="row justify-content-center">
+        <div class="col-lg-8 col-md-10">
+          <div class="card shadow border-0 rounded-4 p-4 p-md-5">
+            <h2 class="h3 fw-bold text-center text-success mb-4"><i class="fa-solid fa-calendar-check me-2"></i>Reserva tu visita</h2>
+            
+            <form id="form1" method="POST" action="./php/conexion_php.php">
+              <div class="mb-3">
+                <label for="nombre" class="form-label fw-bold">Nombre Completo</label>
+                <input type="text" name="nombre" id="nombre" class="form-control form-control-lg" required
+                  pattern="[A-Za-z \sÁÉÍÓÚÑáéíóúñ]{3,80}" placeholder="Ej. Ana García López">
+              </div>
+
+              <div class="mb-3">
+                <label for="email" class="form-label fw-bold">Correo Electrónico</label>
+                <input type="email" id="email" name="email" class="form-control form-control-lg" required
+                  placeholder="ejemplo@correo.com">
+              </div>
+
+              <div class="mb-3">
+                <label for="telefono" class="form-label fw-bold">Teléfono (10 dígitos)</label>
+                <input type="tel" id="telefono" name="telefono" class="form-control form-control-lg" required maxlength="10"
+                  pattern="[0-9]{10}" placeholder="Ej. 5512345678">
+              </div>
+
+              <div class="mb-3">
+                <label for="genero" class="form-label fw-bold">Género</label>
+                <select id="genero" name="genero" class="form-select form-select-lg" required>
+                  <option value="">Selecciona tu género</option>
+                  <option value="Femenino">Femenino</option>
+                  <option value="Masculino">Masculino</option>
+                  <option value="No binario">No binario</option>
+                </select>
+              </div>
+
+              <div class="mb-4">
+                <label for="comentarios" class="form-label fw-bold">Comentarios o Tratamiento de Interés</label>
+                <textarea id="comentarios" name="comentarios" class="form-control" rows="4" maxlength="200" required
+                  placeholder="Escribe tus dudas, sugerencias o preferencia de horario..."></textarea>
+                <div class="form-text text-end">Máximo 200 caracteres</div>
+              </div>
+
+              <div class="mb-4">
+                <div class="form-check form-switch bg-light p-3 rounded-3 border">
+                  <input class="form-check-input ms-0 me-2" type="checkbox" role="switch" id="switchCheckChecked"
+                    name="switchCheckChecked" checked>
+                  <label class="form-check-label fw-semibold" for="switchCheckChecked">Acepto el Aviso de Privacidad y Términos</label>
+                </div>
+              </div>
+
+              <div class="d-grid gap-2 d-md-flex justify-content-md-end">
+                <input type="reset" id="cancelar" name="Cancelar" value="Cancelar" class="btn btn-outline-danger btn-lg px-4 me-md-2">
+                <input type="submit" id="enviar" name="Enviar" value="Enviar Información" class="btn btn-success btn-lg px-5">
+              </div>
+            </form>
+
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Botón Ir Arriba (Back to top) -->
+  <button type="button" id="btnBackToTop" class="btn btn-success rounded-circle position-fixed bottom-0 end-0 m-4 shadow" style="display: none; width: 48px; height: 48px; z-index: 1050;">
+    <i class="fa-solid fa-arrow-up"></i>
+  </button>
+
+  <!-- Footer -->
+  <footer id="redesSociales" class="bg-dark text-white py-4 mt-auto">
+    <div class="container text-center">
+      <div class="mb-3">
+        <a href="https://www.youtube.com/" target="_blank" rel="noopener noreferrer" class="text-white me-3 fs-4 hover-opacity">
+          <i class="fa-brands fa-youtube"></i>
+        </a>
+        <a href="https://web.facebook.com" target="_blank" rel="noopener noreferrer" class="text-white me-3 fs-4 hover-opacity">
+          <i class="fa-brands fa-facebook"></i>
+        </a>
+        <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" class="text-white me-3 fs-4 hover-opacity">
+          <i class="fa-brands fa-instagram"></i>
+        </a>
+        <a href="https://x.com/?lang=es" target="_blank" rel="noopener noreferrer" class="text-white fs-4 hover-opacity">
+          <i class="fa-brands fa-x-twitter"></i>
+        </a>
+      </div>
+      <p class="mb-1 text-secondary">SpaAndMore - Todos los derechos reservados</p>
+      <p class="mb-0 text-secondary">© 2026 SpaAndMore</p>
+    </div>
+  </footer>
+
+</body>
+
+</html>

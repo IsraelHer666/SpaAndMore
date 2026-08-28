@@ -1,0 +1,113 @@
+
+html,body {
+			height: 100%;
+		}
+		.pano {
+			width: 100%;
+			height: 100%;
+			margin: 0 auto;
+			cursor: move;
+		}
+		.pano .controls {
+			position: relative;
+			top: 40%;
+		}
+		.pano .controls a {
+			position: absolute;
+			display: inline-block;
+			text-decoration: none;
+			color: #eee;
+			font-size: 3em;
+			width: 20px;
+			height: 20px;
+		}
+		.pano .controls a.left {
+			left: 10px;
+		}
+		.pano .controls a.right {
+			right: 10px;
+		}
+		.pano.moving .controls a {
+			opacity: 0.4;
+			color: #eee;
+		}
+
+
+/* --- 1. Estilos Base (Móvil) --- */
+/* Pantallas de 0px a 767px */
+
+.navbar {
+  position: relative;
+  z-index: 1000 !important;
+  background-color: #f8f9fa !important;
+}
+
+.intro {
+  position: relative;
+  width: 100%;
+  overflow: hidden;
+}
+
+.text {
+  position: absolute;
+  top: 50%; 
+  left: 50%;
+  transform: translate(-50%, -50%); 
+  text-align: center;
+  width: 90%; 
+  z-index: 1;
+}
+
+.text h1 {
+  font-size: 1rem; 
+  color: wheat;
+  font-family: monospace; 
+  text-shadow: 2px 2px 4px rgba(0,0,0,0.7); 
+}
+
+.text p {
+  font-size: .7rem;
+  color: white;
+  font-family: monospace;
+  text-shadow: 1px 1px 3px rgba(0,0,0,0.7);
+}
+
+.contenido{
+	margin: 10% 2%;
+}
+/* --- 2. Tableta --- */
+/* Pantallas de 768px en adelante */
+@media (min-width: 768px) {
+  body {
+    font-size: 16px;
+  }
+  .text h1 {
+    font-size: 3rem;
+  }
+  .text p {
+    font-size: 1.4rem;
+  }
+}
+
+/* --- 3. Escritorio (Desktop) --- */
+/* Pantallas de 1024px en adelante */
+@media (min-width: 1024px) {
+  .text h1 {
+    font-size: 3rem;
+  }
+  .text p {
+    font-size: 1rem;
+  }
+  #redesSociales{
+  	margin: 10% 0%;
+  }
+  .mapa{
+  	display: flex;
+  	justify-content: center;
+  	align-items: center;
+  }
+  .textoUbi{
+  	margin-left: 2%;
+  }
+}
+
